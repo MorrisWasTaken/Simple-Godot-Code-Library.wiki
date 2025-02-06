@@ -67,4 +67,5 @@ For Music I personally use Ableton Live but that is expensive and hard so for a 
 Get Audacity From [The Official Website](https://www.audacityteam.org/)
 
 BONUS: Use https://pixabay.com/sound-effects/ for, you guessed it: Free SFX
+
 BONUS2: Use https://imrane03.github.io/better-sam/ to create "Faith" like Voices
