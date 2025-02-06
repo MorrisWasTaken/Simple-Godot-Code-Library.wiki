@@ -69,3 +69,28 @@ Get Audacity From [The Official Website](https://www.audacityteam.org/)
 BONUS: Use https://pixabay.com/sound-effects/ for, you guessed it: Free SFX
 
 BONUS2: Use https://imrane03.github.io/better-sam/ to create "Faith" like Voices
+
+## Project planning
+**_Trello_**
+
+I have Used alot of project planning software but trello is by far the easiest to use, it requires litterally no skill.
+There isn't much to say about trello other than it will help you plan out your projects
+
+Personally It has Helped me evade Procrastination quite alot and I end up spending less time distracted while working 🤥
+
+https://trello.com
+
+## Shaders
+**_Godot Shaders_**
+
+If you know how to actually write shaders holy fucking cow we need to be friends because i have no idea. shaders take all my coding knowledge and throw it straight out the window! thats why I use: https://godotshaders.com/
+
+godotshaders.com is a community driven shader library and holy shit its great! theres so many free shaders for almost everything!
+
+BONUS: Some Great Shaders Include:
+
+https://godotshaders.com/shader/ps1-psx-model/
+
+https://godotshaders.com/shader/ps1-psx-postprocessing/
+
+https://godotshaders.com/shader/bodycam/
