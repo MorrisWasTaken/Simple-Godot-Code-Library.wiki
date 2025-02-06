@@ -56,3 +56,10 @@ Now Mixamo is a Real life saver, Because if you can't model, you probably can't 
 [Mixamo](https://www.mixamo.com/#/)
 
 BONUS: https://poly.pizza is a great for getting free low poly models and sometimes even animations.
+
+## Audio Editing
+**_Audacity and Garage Band_**
+
+Now we are starting to enter uncharted territory, Audacity is a free Open-Source Editing Software that is at the same time light and easy, and big and powerful! I personally don't have much experience with it except making audio fade and cutting it 😅
+
+For Music I personally use Ableton Live but that is expensive and hard so for a beginner I would recommend Garage Band. If you own a mac or an Iphone you get an extemly Powerful Music Maker right with it, now if you are on android I unfortunatly don't have a suggestion but I am sure there is!
