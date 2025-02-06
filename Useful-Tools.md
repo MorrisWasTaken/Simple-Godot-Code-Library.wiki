@@ -30,8 +30,29 @@ Get it from [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) for
 Again, Everyone saw this coming but you gotta give it their points, Aseprite is REALLY good.
 with many advanced tools i catch myself using it even for normal image editing. There is a Ton of super useful features you dont wanna miss out.
 
+![FV_MainChar](https://github.com/user-attachments/assets/cf6ea26c-8f83-4149-8cc9-2bd11d9fe944)
+
+
+On Top of That it is Open Source wich is great!
+
 Note that it odes cost 20 bucks but if you ask me its well worth it, and if you don't want to pay, there are ways to get it for free! (legally)
 
 Get it from the [Official Website](https://www.aseprite.org/) or the [Free Trial](https://www.aseprite.org/trial/)
+Get it From [Steam](https://store.steampowered.com/app/431730/Aseprite/) With Frequent Discounts **(Recommended)**
 
 You can also get it for completly free by following [This Tutorial](https://www.youtube.com/watch?v=WKeNJh_gIJU)
+
+## Modeling and Animation
+**_Blender And Mixamo_**
+
+Again, very common tools, but I'll get into niche tools later.
+Blender is a Free Open Source Modeling, Animating, Texturing and more Programm but I only really use it for Modeling honestly.
+It is Really Great, Really High Quality and REALLY Hard. 
+But Beleive me, there is no easier modeling software, in fact. ecxept maya wich costs like 200$ I don't know any other software to do that
+
+Now Mixamo is a Real life saver, Because if you can't model, you probably can't animate either and Mixamo provides free models AND animations wich is GREAT!
+
+[Blender](https://www.blender.org/)
+[Mixamo](https://www.mixamo.com/#/)
+
+BONUS: https://poly.pizza is a great for getting free low poly models and sometimes even animations.
