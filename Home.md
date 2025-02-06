@@ -1,1 +1,1 @@
-Welcome to the Simple-Godot Wiki, where you can expect to find lots of information like useful tools, humanized documentation and more!
+Welcome to the Simple Godot Wiki, where you can expect to find lots of information like useful tools, humanized documentation and more!
