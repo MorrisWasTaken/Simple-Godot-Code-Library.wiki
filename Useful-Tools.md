@@ -80,6 +80,16 @@ Personally It has Helped me evade Procrastination quite alot and I end up spendi
 
 https://trello.com
 
+## Publishing
+**_itch.io and Steam_**
+
+I don't think I have to talk about steam except that they have a 100$ fee for uploading a game.
+
+Itch.io is something similar to steam except that it lets you upload for free, lets you download the actuall installer of a game you bought and lets you have 100% revenue share (you can change the revenue share however you want.)
+
+https://s.team
+https://itch.io
+
 ## Shaders
 **_Godot Shaders_**
 
